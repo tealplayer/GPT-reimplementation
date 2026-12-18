@@ -20,3 +20,6 @@ jupyter notebook gpt-reimplementation.ipynb
 ```
 
 Run the cells top to bottom to train the model and generate sample text.
+
+
+Also added token visualization using CircuitVis, which more clearly shows the previous-token(1:2) and line-start(3:3) heads. 
