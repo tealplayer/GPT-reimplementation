@@ -1,6 +1,3 @@
-# Summarizes what each attention head does on a passage, so you know which heads to inspect in attn.html.
-# Run: python head_summary.py
-
 import torch
 
 from model import GPT, vocab_size, d_model, block_size, num_heads, n_layers, d_ff, encoder, file_content

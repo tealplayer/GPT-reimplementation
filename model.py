@@ -1,6 +1,3 @@
-# Model definition copied from the gpt-reimplementation notebook, minus training.
-# Keep this in sync with the notebook if you change the architecture.
-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
