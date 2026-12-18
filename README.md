@@ -11,6 +11,9 @@ Based on:
 
 - `gpt-reimplementation.ipynb` — the full notebook: character-level tokenizer, train/val split and batching, multi-head self-attention, transformer blocks, the training loop, sampling, and attention-pattern analysis.
 - `input.txt` — the Tiny Shakespeare corpus (~1.1 MB) used as training data (the notebook also downloads it directly).
+- `attn_viz.py` - attention-pattern viewer for the TinyShakespeare GPT
+- `model.py` - model definition copied from gpt-reimplemnentation notebook(no training)
+- `head_summary.py` - summarizes what each attention head does, so we know which heads to inspect in `attn.html`
 
 ## Usage
 
